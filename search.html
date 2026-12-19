@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organ Search | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+
+        <nav>
+            <a href="index.html" data-translate="Home">Home</a>
+            <a href="login.html" data-translate="loginNav">Login</a>
+            <a href="register.html" data-translate="registerNav">Register</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="search-section">
+
+        <h1 data-translate="searchTitle">Find Organ Availability</h1>
+
+        <p data-translate="searchDescription">
+            Search availability information shared by hospitals.
+        </p>
+
+        <div class="search-box">
+
+            <label data-translate="selectOrgan">Select Organ</label>
+
+            <select id="organ">
+                <option value="" data-translate="chooseOrgan">Choose an organ</option>
+                <option value="Kidney" data-translate="kidney">Kidney</option>
+                <option value="Liver" data-translate="liver">Liver</option>
+                <option value="Heart" data-translate="heart">Heart</option>
+                <option value="Lungs" data-translate="lungs">Lungs</option>
+                <option value="Pancreas" data-translate="pancreas">Pancreas</option>
+            </select>
+
+            <label data-translate="enterCity">Enter City</label>
+
+            <input type="text" id="city"
+                placeholder="Enter city name"
+                data-translate-placeholder="cityPlaceholder">
+
+            <button onclick="searchOrgan()" data-translate="searchButton">Search</button>
+
+        </div>
+
+        <div id="results"></div>
+
+        <p class="notice" data-translate="searchNotice">
+            Availability information is for coordination only.
+            Final medical suitability and organ allocation must
+            be determined by authorized transplant professionals
+            through official systems.
+        </p>
+
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

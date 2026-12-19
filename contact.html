@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Support | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">OrganConnect</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h1>Contact & Support</h1>
+    <p>We're here to help you with OrganConnect.</p>
+
+    <div class="contact-card">
+        <h3>Project Support</h3>
+        <p>Email: support@organconnect.demo</p>
+        <p>Support Hours: Monday - Friday</p>
+        <p>Platform: OrganConnect Demo</p>
+    </div>
+
+    <h2>Send a Support Request</h2>
+
+    <form id="supportForm">
+
+        <label>Hospital Name</label>
+        <input type="text" id="hospitalName"
+               placeholder="Enter hospital name" required>
+
+        <label>Subject</label>
+        <input type="text" id="subject"
+               placeholder="Enter subject" required>
+
+        <label>Message</label>
+        <textarea id="message"
+                  placeholder="Describe your issue"
+                  required></textarea>
+
+        <button type="submit">Submit Request</button>
+
+    </form>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="contact-card">
+        <h3>What is OrganConnect?</h3>
+        <p>A hospital-based platform for sharing organ availability information.</p>
+    </div>
+
+    <div class="contact-card">
+        <h3>Is this connected to real hospitals?</h3>
+        <p>No. This is a demonstration prototype.</p>
+    </div>
+
+    <div class="contact-card">
+        <h3>How can I get help?</h3>
+        <p>Use the OrganConnect AI Assistant or contact your project team.</p>
+    </div>
+
+    <p class="verification-note">
+        Demo only: This form does not send or store support requests.
+        Do not enter confidential or personal medical information.
+    </p>
+
+</main>
+
+<script>
+document.getElementById("supportForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Demo support request submitted successfully!");
+    this.reset();
+});
+</script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

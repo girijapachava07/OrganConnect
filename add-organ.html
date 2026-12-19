@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Organ Availability | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+        <nav>
+            <a href="dashboard.html" data-translate="dashboardNav">Dashboard</a>
+            <a href="search.html" data-translate="organSearchNav">Organ Search</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="login-section">
+        <div class="login-box">
+
+            <h1 data-translate="addAvailability">Add Availability</h1>
+            <p data-translate="availabilityDescription">Submit organ availability information</p>
+
+            <form id="organForm">
+
+                <label data-translate="hospitalName">Hospital Name</label>
+                <input type="text" id="hospitalName"
+                    placeholder="Enter hospital name"
+                    data-translate-placeholder="hospitalNamePlaceholder" required>
+
+                <label data-translate="selectOrgan">Select Organ</label>
+                <select id="organType" required>
+                    <option value="" data-translate="chooseOrgan">Choose organ</option>
+                    <option value="Kidney" data-translate="kidney">Kidney</option>
+                    <option value="Liver" data-translate="liver">Liver</option>
+                    <option value="Heart" data-translate="heart">Heart</option>
+                    <option value="Lungs" data-translate="lungs">Lungs</option>
+                    <option value="Pancreas" data-translate="pancreas">Pancreas</option>
+                </select>
+
+                <label data-translate="bloodGroup">Blood Group</label>
+                <select id="bloodGroup" required>
+                    <option value="" data-translate="chooseBloodGroup">Choose blood group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+
+                <label data-translate="hospitalCity">Hospital City</label>
+                <input type="text" id="hospitalCity"
+                    placeholder="Enter city"
+                    data-translate-placeholder="cityPlaceholder" required>
+
+                <label data-translate="availabilityStatus">Availability Status</label>
+                <select id="availability" required>
+                    <option value="" data-translate="chooseStatus">Choose status</option>
+                    <option value="Available for coordination" data-translate="availableCoordination">Available for coordination</option>
+                    <option value="Under review" data-translate="underReview">Under review</option>
+                    <option value="Unavailable" data-translate="unavailable">Unavailable</option>
+                </select>
+
+                <button type="submit" data-translate="submitInformation">Submit Information</button>
+
+            </form>
+
+            <p>
+                <a href="dashboard.html" data-translate="backDashboard">Back to Dashboard</a>
+            </p>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

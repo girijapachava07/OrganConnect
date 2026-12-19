@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Profile | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+
+        <nav>
+            <a href="dashboard.html" data-translate="dashboardNav">Dashboard</a>
+            <a href="search.html" data-translate="organSearchNav">Organ Search</a>
+            <a href="login.html" data-translate="logout">Logout</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="login-section">
+        <div class="login-box">
+
+            <h1 data-translate="profileTitle">Hospital Profile</h1>
+
+            <p>
+                <strong data-translate="profileHospitalName">Hospital Name:</strong>
+                Demo Hospital
+            </p>
+
+            <p>
+                <strong data-translate="profileEmail">Email:</strong>
+                demo@hospital.com
+            </p>
+
+            <p>
+                <strong data-translate="profileCity">City:</strong>
+                Hyderabad
+            </p>
+
+            <p>
+                <strong data-translate="accountStatus">Account Status:</strong>
+                <span data-translate="demoNotVerified">Demo Account - Not Verified</span>
+            </p>
+
+            <a href="dashboard.html" data-translate="backDashboard">Back to Dashboard</a>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

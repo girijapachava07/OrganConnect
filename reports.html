@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Reports | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+
+        <nav>
+            <a href="dashboard.html" data-translate="dashboardNav">Dashboard</a>
+            <a href="search.html" data-translate="organSearchNav">Organ Search</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="login-section">
+        <div class="login-box">
+
+            <h1 data-translate="medicalReports">Medical Reports</h1>
+            <p data-translate="reportDescription">Upload reports for authorized medical review</p>
+
+            <form id="reportForm">
+
+                <label data-translate="hospitalName">Hospital Name</label>
+                <input type="text" id="reportHospital"
+                    placeholder="Enter hospital name"
+                    data-translate-placeholder="hospitalNamePlaceholder" required>
+
+                <label data-translate="referenceId">Reference ID</label>
+                <input type="text" id="referenceId"
+                    placeholder="Enter fictional reference ID"
+                    data-translate-placeholder="referencePlaceholder" required>
+
+                <label data-translate="selectReportType">Select Report Type</label>
+                <select id="reportType" required>
+                    <option value="" data-translate="chooseReport">Choose report type</option>
+                    <option value="Blood Test" data-translate="bloodTest">Blood Test</option>
+                    <option value="Medical Assessment" data-translate="medicalAssessment">Medical Assessment</option>
+                    <option value="Organ Evaluation" data-translate="organEvaluation">Organ Evaluation</option>
+                    <option value="Other" data-translate="otherReport">Other</option>
+                </select>
+
+                <label data-translate="uploadSampleReport">Upload Sample Report</label>
+                <input type="file" id="medicalFile"
+                    accept=".pdf,.jpg,.jpeg,.png" required>
+
+                <button type="submit" data-translate="submitReport">Submit Report</button>
+
+            </form>
+
+            <p>
+                <a href="dashboard.html" data-translate="backDashboard">Back to Dashboard</a>
+            </p>
+
+            <p data-translate="demoReportNotice">
+                Demo only: Use fictional sample reports. Do not upload real patient records.
+            </p>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

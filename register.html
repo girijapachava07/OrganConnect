@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Registration | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+        <nav>
+            <a href="index.html" data-translate="Home">Home</a>
+            <a href="login.html" data-translate="Hospital Login">Hospital Login</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="login-section">
+
+        <div class="login-box">
+            <h1 data-translate="registerTitle">Register Hospital</h1>
+            <p data-translate="joinNetwork">Join the OrganConnect hospital network</p>
+
+            <form id="registerForm">
+
+                <label data-translate="hospitalName">Hospital Name</label>
+                <input type="text" placeholder="Enter hospital name"
+                    data-translate-placeholder="hospitalNamePlaceholder" required>
+
+                <label data-translate="hospitalEmail">Hospital Email</label>
+                <input type="email" placeholder="Enter hospital email"
+                    data-translate-placeholder="emailPlaceholder" required>
+
+                <label data-translate="contactNumber">Contact Number</label>
+                <input type="tel" placeholder="Enter contact number"
+                    data-translate-placeholder="contactPlaceholder" required>
+
+                <label data-translate="hospitalAddress">Hospital Address</label>
+                <input type="text" placeholder="Enter hospital address"
+                    data-translate-placeholder="addressPlaceholder" required>
+
+                <label data-translate="createPassword">Create Password</label>
+                <input type="password" placeholder="Create password"
+                    data-translate-placeholder="createPasswordPlaceholder" required>
+
+                <button type="submit" data-translate="registerButton">Register Hospital</button>
+
+            </form>
+
+            <p data-translate="alreadyRegistered">Already registered?</p>
+            <a href="login.html" data-translate="loginHere">Login here</a>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

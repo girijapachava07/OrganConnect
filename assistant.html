@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+
+        <nav>
+            <a href="dashboard.html" data-translate="dashboardNav">Dashboard</a>
+            <a href="index.html" data-translate="Home">Home</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    <section class="assistant-section">
+
+        <div class="assistant-box">
+
+            <h1 data-translate="assistantTitle">
+                OrganConnect AI Assistant
+            </h1>
+
+            <p data-translate="assistantDescription">
+                Your guide to using OrganConnect
+            </p>
+            <div class="faq-section">
+    <h3>Frequently Asked Questions</h3>
+
+    <button onclick="askFAQ('What is OrganConnect?')">
+        What is OrganConnect?
+    </button>
+
+    <button onclick="askFAQ('How does OrganConnect work?')">
+        How does it work?
+    </button>
+
+    <button onclick="askFAQ('How do I search for organs?')">
+        How do I search?
+    </button>
+
+    <button onclick="askFAQ('How do I add organ availability?')">
+        Add organ availability
+    </button>
+
+    <button onclick="askFAQ('Are real hospitals connected?')">
+        Are real hospitals connected?
+    </button>
+
+    <button onclick="askFAQ('How do I contact support?')">
+        Contact support
+    </button>
+</div>
+<div class="assistant-profile">
+    <img src="images/ai-avatar.png"
+         alt="OrganConnect AI Assistant"
+         class="ai-avatar">
+
+    <div>
+        <h2 data-translate="assistantName">OrganConnect AI</h2>
+<p data-translate="virtualAssistant">Your virtual assistant</p>
+    </div>
+</div>
+            <div id="chatBox" class="chat-box">
+                <div class="bot-message" data-translate="assistantWelcome">
+                    Hello! Welcome to OrganConnect.
+                    How can I help you today?
+                </div>
+            </div>
+
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Type or speak your question..."
+                    data-translate-placeholder="assistantPlaceholder"
+                >
+
+                <button onclick="sendMessage()" data-translate="sendButton">
+                    Send
+                </button>
+
+                <button onclick="startListening()" type="button"
+                    data-translate="speakButton">
+                    🎤 Speak
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>

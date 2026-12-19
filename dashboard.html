@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Dashboard | OrganConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OrganConnect</div>
+
+        <nav>
+            <a href="index.html" data-translate="Home">Home</a>
+            <a href="search.html" data-translate="organSearchNav">Organ Search</a>
+            <a href="login.html" data-translate="logout">Logout</a>
+
+            <select id="languageSelector" onchange="changeLanguage(this.value)">
+                <option value="en">English</option>
+                <option value="te">తెలుగు</option>
+                <option value="hi">हिन्दी</option>
+                <option value="ta">தமிழ்</option>
+                <option value="kn">ಕನ್ನಡ</option>
+                <option value="ml">മലയാളം</option>
+            </select>
+        </nav>
+    </header>
+
+    
+<div class="dashboard-container">
+
+    <div class="dashboard-card">
+        <h2 data-translate="organAvailability">Organ Availability</h2>
+        <p data-translate="manageAvailability">Manage organ availability information.</p>
+        <a href="add-organ.html"><button data-translate="addAvailability">Add Availability</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2 data-translate="searchOrgans">Search Organs</h2>
+        <p data-translate="exploreAvailability">Explore availability shared by hospitals.</p>
+        <a href="search.html"><button data-translate="searchNow">Search Now</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2 data-translate="hospitalProfile">Hospital Profile</h2>
+        <p data-translate="manageProfile">View and manage hospital information.</p>
+        <a href="profile.html"><button data-translate="viewProfile">View Profile</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2 data-translate="medicalReports">Medical Reports</h2>
+        <p data-translate="submitReports">Submit reports for authorized medical review.</p>
+        <a href="reports.html"><button data-translate="uploadReports">Upload Reports</button></a>
+    </div>
+
+    <div class="dashboard-card">
+    <h2>🤖 AI Assistant</h2>
+    <p>Chat with the OrganConnect virtual assistant.</p>
+    <button onclick="openAIChat()">Open AI Assistant</button>
+</div>ef="assistant.html"><button>Open AI Assistant</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>🚨 Emergency Alerts</h2>
+        <p>View important platform announcements.</p>
+        <a href="alerts.html"><button>View Alerts</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>Contact & Support</h2>
+        <p>Get help and submit support requests.</p>
+        <a href="contact.html"><button>Contact Support</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>Admin Dashboard</h2>
+        <p>View platform statistics and demo activities.</p>
+        <a href="admin.html"><button>Open Admin Dashboard</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>Hospital Verification</h2>
+        <p>View hospital verification status and checklist.</p>
+        <a href="verification.html"><button>View Verification</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>Activity History</h2>
+        <p>View recent hospital activities and updates.</p>
+        <a href="activity.html"><button>View Activity</button></a>
+    </div>
+
+    <div class="dashboard-card">
+        <h2>Notifications</h2>
+        <p>View hospital updates and announcements.</p>
+        <a href="notifications.html"><button>View Notifications</button></a>
+    </div>
+
+</div>
+
+
+    </section>
+
+<!-- Floating AI Assistant -->
+<div class="ai-chat-popup" id="aiChatPopup">
+
+    <div class="ai-chat-header">
+        <span>🤖 OrganConnect AI</span>
+        <button onclick="closeAIChat()">✖</button>
+    </div>
+
+    <div id="dashboardChatBox" class="chat-box">
+        <div class="bot-message">
+            Hello! Welcome to OrganConnect.
+            How can I help you today?
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input type="text" id="dashboardUserMessage"
+               placeholder="Type your question...">
+
+        <button onclick="sendDashboardMessage()">Send</button>
+
+        <button onclick="startDashboardListening()">🎤</button>
+    </div>
+
+</div>
+
+<button class="ai-floating-button" onclick="openAIChat()">
+    🤖
+</button>
+
+    <script src="script.js"></script>
+<footer class="site-footer">
+
+    <h3>OrganConnect</h3>
+
+    <p>Connecting Hospitals. Supporting Lives.</p>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="assistant.html">AI Assistant</a>
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <p>© 2026 OrganConnect | TriNova Team</p>
+
+    <p>Demo Project for Educational Purposes</p>
+
+</footer>
+</body>
+</html>
